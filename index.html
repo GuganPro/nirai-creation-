@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Favicon Set -->
+  <link rel="icon" type="image/png" href="logo/logo.png">
+  <link rel="apple-touch-icon" href="logo/logo.png">
+  
+  <!-- SEO Meta Tags -->
+  <title>Nirai Creations | Luxury Handmade Boutique & Professional Academy</title>
+  <meta name="description" content="Discover premium handcrafted Aari work, bridal mehendi, silk thread jewellery, professional saree draping, and customized gifts at Nirai Creations, Kumbakonam. Join our certified training classes today.">
+  <meta name="keywords" content="Nirai Creations, Kumbakonam, Aari work bridal blouses, Bridal Mehendi, Thread Jewellery, Saree Draping, Customized Gifts, Handcrafted boutique, Aari Work Classes, Mehendi Art classes, Saree Draping Classes">
+  <meta name="author" content="Nirai Creations">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://niraicreations.com/">
+  <meta property="og:title" content="Nirai Creations | Luxury Handmade Boutique & Professional Academy">
+  <meta property="og:description" content="Elegant customized handmade products and certified training courses for every occasion. Based in Kumbakonam.">
+  <meta property="og:image" content="images/file_00000000c1187208b12f0803a106b814.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://niraicreations.com/">
+  <meta property="twitter:title" content="Nirai Creations | Luxury Handmade Boutique & Professional Academy">
+  <meta property="twitter:description" content="Elegant customized handmade products and certified training courses for every occasion. Based in Kumbakonam.">
+  <meta property="twitter:image" content="images/file_00000000c1187208b12f0803a106b814.png">
+
+  <!-- Schema.org Markup for Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Nirai Creations",
+    "image": "images/file_00000000c1187208b12f0803a106b814.png",
+    "@id": "https://niraicreations.com/#business",
+    "url": "https://niraicreations.com/",
+    "telephone": "+916369207992",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kumbakonam",
+      "addressLocality": "Kumbakonam",
+      "addressRegion": "Tamil Nadu",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "10.963499",
+      "longitude": "79.378949"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "19:00"
+    },
+    "sameAs": [
+      "https://www.instagram.com/nirai.creations?igsh=MWI5ZHEzYm9iaXZsZw==",
+      "https://www.youtube.com/@niraicreations8254"
+    ]
+  }
+  </script>
+
+  <!-- Preconnect Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Stylesheets CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#F7C8D8',
+              light: '#FCE8EF',
+              dark: '#E2B2C2',
+            },
+            secondary: '#FFF7F5',
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F9E79F',
+              dark: '#B38728',
+            },
+            darkText: '#333333'
+          },
+          fontFamily: {
+            heading: ['Playfair Display', 'serif'],
+            body: ['Poppins', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-secondary text-darkText selection:bg-primary selection:text-white">
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Loading Animation -->
+  <div id="loader-wrapper">
+    <div class="loader-logo text-center flex flex-col items-center">
+      <img src="logo/logo.png" alt="Nirai Creations Logo" class="w-20 h-20 object-cover mb-4 rounded-full border border-gold/30">
+      <h1 class="font-heading text-4xl font-bold text-gold-gradient tracking-widest">NIRAI</h1>
+      <p class="font-body text-xs text-amber-600 tracking-widest mt-1">CREATIONS</p>
+    </div>
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header id="main-header" class="fixed top-0 left-0 w-full z-50 py-5 transition-all duration-300 glassmorphism border-b border-primary/20">
+    <div class="container mx-auto px-4 md:px-8 flex items-center justify-between">
+      <!-- Logo Area -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-full overflow-hidden border border-gold/40 flex items-center justify-center bg-white shadow-sm">
+          <img src="logo/logo.png" alt="Nirai Creations Logo" class="w-full h-full object-cover scale-105 group-hover:scale-110 transition-transform duration-300">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-heading text-xl md:text-2xl font-bold tracking-wider text-darkText group-hover:text-gold transition-colors duration-300">Nirai Creations</span>
+          <span class="text-[9px] uppercase tracking-widest text-amber-600 dark:text-gold-light">Handcrafted with Love</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="#home" class="font-body text-sm font-medium hover-gold-grow text-darkText transition-colors duration-300">Home</a>
+        <a href="#about" class="font-body text-sm font-medium hover-gold-grow text-darkText transition-colors duration-300">About</a>
+        <a href="#services" class="font-body text-sm font-medium hover-gold-grow text-darkText transition-colors duration-300">Services</a>
+        <a href="#training" class="font-body text-sm font-medium hover-gold-grow text-darkText transition-colors duration-300">Training</a>
+        <a href="#gallery" class="font-body text-sm font-medium hover-gold-grow text-darkText transition-colors duration-300">Gallery</a>
+        <a href="#testimonials" class="font-body text-sm font-medium hover-gold-grow text-darkText transition-colors duration-300">Testimonials</a>
+        <a href="#certificates" class="font-body text-sm font-medium hover-gold-grow text-darkText transition-colors duration-300">Certificates</a>
+        <a href="#faq" class="font-body text-sm font-medium hover-gold-grow text-darkText transition-colors duration-300">FAQ</a>
+        <a href="#contact" class="font-body text-sm font-medium hover-gold-grow text-darkText transition-colors duration-300">Contact</a>
+      </nav>
+
+      <!-- Right Header Actions (Theme + Social + CTA) -->
+      <div class="hidden lg:flex items-center gap-4">
+        <!-- Instagram & YouTube -->
+        <a href="https://www.instagram.com/nirai.creations?igsh=MWI5ZHEzYm9iaXZsZw==" target="_blank" class="text-darkText hover:text-gold text-lg transition-colors" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.youtube.com/@niraicreations8254" target="_blank" class="text-darkText hover:text-gold text-lg transition-colors" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        
+        <!-- Dark Mode Toggle -->
+        <button id="theme-toggle" class="w-10 h-10 rounded-full flex items-center justify-center border border-primary/40 text-darkText hover:border-gold hover:text-gold transition-all duration-300 bg-white/40 dark:bg-black/30" aria-label="Toggle theme">
+          <i id="theme-icon" class="fa-solid fa-moon"></i>
+        </button>
+        <!-- CTA Quick Booking -->
+        <a href="#contact" class="btn-luxury btn-luxury-primary px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider">Book Now</a>
+      </div>
+
+      <!-- Mobile Nav Buttons -->
+      <div class="flex lg:hidden items-center gap-3">
+        <!-- Dark Mode Toggle (Mobile) -->
+        <button id="theme-toggle-mobile" onclick="document.getElementById('theme-toggle').click();" class="w-9 h-9 rounded-full flex items-center justify-center border border-primary/40 text-darkText bg-white/40 dark:bg-black/30" aria-label="Toggle theme">
+          <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+        <!-- Menu Button -->
+        <button id="mobile-menu-btn" class="w-10 h-10 rounded-lg flex items-center justify-center border border-primary/40 text-darkText bg-white/30 dark:bg-black/20" aria-label="Open menu">
+          <i class="fa-solid fa-bars-staggered text-lg"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-drawer-overlay" class="fixed inset-0 bg-black opacity-0 pointer-events-none transition-opacity duration-300 z-50"></div>
+  <div id="mobile-drawer" class="fixed top-0 right-0 h-full w-[280px] bg-white dark:bg-neutral-900 border-l border-primary/20 shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-in-out p-6 flex flex-col justify-between">
+    <div>
+      <div class="flex items-center justify-between border-b border-gray-100 dark:border-neutral-800 pb-4 mb-6">
+        <span class="font-heading text-lg font-bold text-darkText">Menu</span>
+        <button id="mobile-menu-close" class="w-8 h-8 rounded-full border border-gray-200 dark:border-neutral-800 flex items-center justify-center text-darkText hover:text-gold" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-4">
+        <a href="#home" class="mobile-nav-link font-body text-base font-medium text-darkText hover:text-gold">Home</a>
+        <a href="#about" class="mobile-nav-link font-body text-base font-medium text-darkText hover:text-gold">About</a>
+        <a href="#services" class="mobile-nav-link font-body text-base font-medium text-darkText hover:text-gold">Services</a>
+        <a href="#training" class="mobile-nav-link font-body text-base font-medium text-darkText hover:text-gold">Training</a>
+        <a href="#gallery" class="mobile-nav-link font-body text-base font-medium text-darkText hover:text-gold">Gallery</a>
+        <a href="#testimonials" class="mobile-nav-link font-body text-base font-medium text-darkText hover:text-gold">Testimonials</a>
+        <a href="#certificates" class="mobile-nav-link font-body text-base font-medium text-darkText hover:text-gold">Certificates</a>
+        <a href="#faq" class="mobile-nav-link font-body text-base font-medium text-darkText hover:text-gold">FAQ</a>
+        <a href="#contact" class="mobile-nav-link font-body text-base font-medium text-darkText hover:text-gold">Contact</a>
+      </nav>
+    </div>
+    <div class="border-t border-gray-100 dark:border-neutral-800 pt-6">
+      <div class="flex gap-4 mb-4">
+        <a href="https://www.instagram.com/nirai.creations?igsh=MWI5ZHEzYm9iaXZsZw==" target="_blank" class="w-8 h-8 rounded-full border border-primary/40 flex items-center justify-center text-darkText hover:text-gold">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.youtube.com/@niraicreations8254" target="_blank" class="w-8 h-8 rounded-full border border-primary/40 flex items-center justify-center text-darkText hover:text-gold">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+      </div>
+      <a href="tel:6369207992" class="flex items-center gap-3 text-sm text-darkText mb-3 hover:text-gold">
+        <i class="fa-solid fa-phone text-amber-500"></i>
+        <span>+91 6369207992</span>
+      </a>
+      <a href="mailto:niraicreations55@gmail.com" class="flex items-center gap-3 text-sm text-darkText hover:text-gold">
+        <i class="fa-solid fa-envelope text-amber-500"></i>
+        <span>niraicreations55@gmail.com</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section id="home" class="relative min-h-screen pt-28 md:pt-36 pb-16 flex items-center overflow-hidden">
+    <!-- Decorative Floating Orbs -->
+    <div class="absolute top-[10%] left-[-5%] w-[40vw] h-[40vw] rounded-full bg-primary/20 blur-[120px] animate-float pointer-events-none"></div>
+    <div class="absolute bottom-[5%] right-[-5%] w-[35vw] h-[35vw] rounded-full bg-gold/15 blur-[100px] animate-float pointer-events-none" style="animation-delay: -3s;"></div>
+
+    <div class="container mx-auto px-4 md:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Column Text -->
+      <div class="lg:col-span-7 text-center lg:text-left flex flex-col justify-center" data-aos="fade-right">
+        <!-- Badge -->
+        <span class="inline-flex self-center lg:self-start items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/30 text-xs font-semibold text-amber-700 dark:text-primary-light uppercase tracking-wider mb-6">
+          <i class="fa-solid fa-sparkles text-amber-500 animate-pulse"></i> Handcrafted Excellence
+        </span>
+        
+        <!-- Brand Logo inside Hero -->
+        <div class="flex items-center justify-center lg:justify-start gap-4 mb-6">
+          <img src="logo/logo.png" alt="Nirai Creations Logo" class="w-16 h-16 rounded-full border-2 border-gold object-cover shadow-md">
+          <div class="text-left">
+            <p class="font-heading text-lg font-bold text-darkText tracking-widest">NIRAI CREATIONS</p>
+            <p class="font-body text-[10px] text-amber-600 dark:text-gold-light tracking-widest uppercase">Kumbakonam</p>
+          </div>
+        </div>
+
+        <!-- Big Luxury Title -->
+        <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight text-darkText mb-6">
+          Handcrafted with Love <br>
+          <span class="text-gold-gradient">Learn with Passion</span>
+        </h1>
+        
+        <!-- Subheading -->
+        <p class="font-body text-base md:text-lg text-light text-muted max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+          Beautiful handmade creations and professional training for every occasion. Elevate your milestones with custom products, and build creative skills with us.
+        </p>
+
+        <!-- Dynamic Badges -->
+        <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 mb-10 max-w-2xl">
+          <span class="px-3.5 py-1.5 text-xs font-medium bg-white dark:bg-neutral-800 shadow-sm border border-primary/20 text-darkText rounded-full"><i class="fa-solid fa-wand-magic-sparkles text-pink-400 mr-1"></i> Customized Work</span>
+          <span class="px-3.5 py-1.5 text-xs font-medium bg-white dark:bg-neutral-800 shadow-sm border border-primary/20 text-darkText rounded-full"><i class="fa-solid fa-crown text-amber-500 mr-1"></i> Aari Work</span>
+          <span class="px-3.5 py-1.5 text-xs font-medium bg-white dark:bg-neutral-800 shadow-sm border border-primary/20 text-darkText rounded-full"><i class="fa-solid fa-leaf text-green-500 mr-1"></i> Mehendi</span>
+          <span class="px-3.5 py-1.5 text-xs font-medium bg-white dark:bg-neutral-800 shadow-sm border border-primary/20 text-darkText rounded-full"><i class="fa-solid fa-gem text-amber-500 mr-1"></i> Thread Jewellery</span>
+          <span class="px-3.5 py-1.5 text-xs font-medium bg-white dark:bg-neutral-800 shadow-sm border border-primary/20 text-darkText rounded-full"><i class="fa-solid fa-vest text-indigo-400 mr-1"></i> Saree Draping</span>
+          <span class="px-3.5 py-1.5 text-xs font-medium bg-white dark:bg-neutral-800 shadow-sm border border-primary/20 text-darkText rounded-full"><i class="fa-solid fa-gift text-red-400 mr-1"></i> Customized Gifts</span>
+          <span class="px-3.5 py-1.5 text-xs font-medium bg-white dark:bg-neutral-800 shadow-sm border border-primary/20 text-darkText rounded-full"><i class="fa-solid fa-graduation-cap text-blue-400 mr-1"></i> Training Classes</span>
+        </div>
+
+        <!-- Buttons CTA -->
+        <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+          <a href="#contact" class="btn-luxury btn-luxury-primary px-8 py-3.5 rounded-full font-semibold uppercase tracking-wider text-sm flex items-center justify-center gap-2">
+            <i class="fa-solid fa-calendar-check"></i> Book Your Order
+          </a>
+          <a href="#training" class="btn-luxury btn-luxury-secondary px-8 py-3.5 rounded-full font-semibold uppercase tracking-wider text-sm flex items-center justify-center gap-2">
+            <i class="fa-solid fa-graduation-cap"></i> Join Our Classes
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column Image (Main brand overview brochure) -->
+      <div class="lg:col-span-5 relative" data-aos="zoom-in" data-aos-delay="200">
+        <!-- Decorative frame borders -->
+        <div class="absolute -inset-4 border border-gold/30 rounded-3xl transform rotate-3 pointer-events-none"></div>
+        <div class="absolute -inset-4 border border-primary/40 rounded-3xl transform -rotate-3 pointer-events-none"></div>
+        
+        <!-- Main Hero Card -->
+        <div class="relative overflow-hidden rounded-2xl glass-card p-3 shadow-2xl bg-white/70">
+          <a href="images/file_00000000c1187208b12f0803a106b814.png" class="glightbox" data-title="Nirai Creations Complete Services" data-description="Premium handcrafted custom blouses, mehendi, jewellery, and gifts.">
+            <img src="images/file_00000000c1187208b12f0803a106b814.png" alt="Nirai Creations Portfolio Overview" class="w-full h-auto rounded-xl object-cover hover:scale-[1.02] transition-transform duration-500">
+          </a>
+          
+          <!-- Experience Badge float -->
+          <div class="absolute bottom-6 left-6 p-4 rounded-xl glassmorphism border border-white/40 shadow-xl flex items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-gold-gradient flex items-center justify-center text-white text-lg font-bold">5+</div>
+            <div>
+              <p class="font-heading text-sm font-bold text-darkText">Years of</p>
+              <p class="font-body text-xs text-light">Crafting Magic</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT SECTION
+       ========================================== -->
+  <section id="about" class="py-24 bg-white/40 dark:bg-black/10 relative">
+    <div class="container mx-auto px-4 md:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Image (Real Aari work neckline close up) -->
+        <div class="lg:col-span-5 order-2 lg:order-1" data-aos="fade-right">
+          <div class="relative rounded-2xl overflow-hidden glass-card p-3 bg-white/60">
+            <img src="images/IMG_20260702_222347.jpg" alt="Aari Work Neckline Craftsmanship" class="w-full h-auto rounded-xl object-cover shadow-md">
+            <div class="absolute top-4 right-4 bg-white dark:bg-neutral-800 text-gold font-body text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+              ✨ Kumbakonam Brand
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Content -->
+        <div class="lg:col-span-7 order-1 lg:order-2" data-aos="fade-left">
+          <span class="text-xs uppercase tracking-widest text-amber-600 dark:text-gold font-semibold mb-2 block">Our Story</span>
+          <h2 class="font-heading text-3xl md:text-4xl font-bold text-darkText mb-6">About Nirai Creations</h2>
+          
+          <div class="space-y-4 font-body text-light text-muted leading-relaxed mb-10">
+            <p class="font-semibold text-darkText text-lg">
+              Welcome to Nirai Creations, where creativity meets craftsmanship.
+            </p>
+            <p>
+              We specialize in customized handmade products and professional training. Our goal is to provide unique designs, quality service, and practical learning experiences that help you celebrate special moments and build creative skills.
+            </p>
+            <p>
+              Under our expert guidance, we take pride in delivering designs that tell a story, custom fitted to match the expectations of our clients. With 5+ years of experience, we nurture both your product designs and creative career goals.
+            </p>
+          </div>
+
+          <!-- Feature Cards Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <!-- 1 -->
+            <div class="p-4 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-4px] transition-all duration-300 shadow-sm">
+              <i class="fa-solid fa-hourglass-start text-amber-500 text-xl mb-2"></i>
+              <h4 class="font-heading text-sm font-bold text-darkText">5+ Years</h4>
+              <p class="text-[10px] text-light mt-0.5">Experience</p>
+            </div>
+            <!-- 2 -->
+            <div class="p-4 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-4px] transition-all duration-300 shadow-sm">
+              <i class="fa-solid fa-face-smile-wink text-pink-400 text-xl mb-2"></i>
+              <h4 class="font-heading text-sm font-bold text-darkText">100+</h4>
+              <p class="text-[10px] text-light mt-0.5">Happy Clients</p>
+            </div>
+            <!-- 3 -->
+            <div class="p-4 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-4px] transition-all duration-300 shadow-sm">
+              <i class="fa-solid fa-gem text-amber-500 text-xl mb-2"></i>
+              <h4 class="font-heading text-sm font-bold text-darkText">Premium</h4>
+              <p class="text-[10px] text-light mt-0.5">Quality Craft</p>
+            </div>
+            <!-- 4 -->
+            <div class="p-4 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-4px] transition-all duration-300 shadow-sm">
+              <i class="fa-solid fa-tags text-blue-400 text-xl mb-2"></i>
+              <h4 class="font-heading text-sm font-bold text-darkText">Affordable</h4>
+              <p class="text-[10px] text-light mt-0.5">Pricing</p>
+            </div>
+            <!-- 5 -->
+            <div class="p-4 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-4px] transition-all duration-300 shadow-sm">
+              <i class="fa-solid fa-wand-magic-sparkles text-indigo-400 text-xl mb-2"></i>
+              <h4 class="font-heading text-sm font-bold text-darkText">Customized</h4>
+              <p class="text-[10px] text-light mt-0.5">Bespoke Design</p>
+            </div>
+            <!-- 6 -->
+            <div class="p-4 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-4px] transition-all duration-300 shadow-sm">
+              <i class="fa-solid fa-calendar-check text-green-400 text-xl mb-2"></i>
+              <h4 class="font-heading text-sm font-bold text-darkText">Timely</h4>
+              <p class="text-[10px] text-light mt-0.5">Safe Delivery</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICES SECTION
+       ========================================== -->
+  <section id="services" class="py-24 relative overflow-hidden">
+    <div class="container mx-auto px-4 md:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-xs uppercase tracking-widest text-amber-600 dark:text-gold font-semibold mb-2 block">Our Expertise</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-bold text-darkText">Boutique Services</h2>
+        <div class="w-24 h-0.5 bg-gold-gradient mx-auto mt-4"></div>
+        <p class="font-body text-sm text-light mt-4">Explore our specialized categories, individually tailored to add elegance to your celebrations and everyday styles.</p>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Service 1: Aari Work -->
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col h-full bg-white/70" data-aos="fade-up" data-aos-delay="100">
+          <div class="h-56 relative overflow-hidden">
+            <img src="images/IMG_20260702_222329.jpg" alt="Bridal Aari Work Design" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 flex items-center gap-2">
+              <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-amber-600 border border-white/20">
+                <i class="fa-solid fa-crown text-base"></i>
+              </div>
+              <h3 class="font-heading text-lg font-bold text-white">Customized Aari Work</h3>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col justify-between flex-grow">
+            <div>
+              <p class="font-body text-xs text-light text-muted mb-4 line-clamp-3">Intricate hand-embroidery patterns on bridal blouses, sarees, and dresses designed to give a premium royal finish for your special occasions.</p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Bridal & Designer Blouses</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Saree Borders & Embroidered Dresses</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Personalized Detailed Stitching</li>
+              </ul>
+            </div>
+            <button class="service-learn-more w-full py-2.5 rounded-xl border border-gold text-xs font-semibold uppercase tracking-wider text-darkText hover:bg-gold hover:text-white transition-colors duration-300" data-service="aari">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Service 2: Mehendi -->
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col h-full bg-white/70" data-aos="fade-up" data-aos-delay="200">
+          <div class="h-56 relative overflow-hidden">
+            <img src="images/IMG_20260702_222442.jpg" alt="Bridal Mehendi Art" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 flex items-center gap-2">
+              <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-amber-600 border border-white/20">
+                <i class="fa-solid fa-leaf text-base"></i>
+              </div>
+              <h3 class="font-heading text-lg font-bold text-white">Mehendi Art</h3>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col justify-between flex-grow">
+            <div>
+              <p class="font-body text-xs text-light text-muted mb-4 line-clamp-3">Organic, chemical-free henna custom art for brides and guests, showcasing beautiful symmetrical designs and dark stain guarantee.</p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Bridal & Engagement Mehendi</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Traditional Indian & Arabic Styles</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Modern and festival designs</li>
+              </ul>
+            </div>
+            <button class="service-learn-more w-full py-2.5 rounded-xl border border-gold text-xs font-semibold uppercase tracking-wider text-darkText hover:bg-gold hover:text-white transition-colors duration-300" data-service="mehendi">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Service 3: Thread Jewellery -->
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col h-full bg-white/70" data-aos="fade-up" data-aos-delay="300">
+          <div class="h-56 relative overflow-hidden">
+            <img src="images/IMG_20260702_222544.jpg" alt="Handmade Thread Hair Accessories" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 flex items-center gap-2">
+              <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-amber-600 border border-white/20">
+                <i class="fa-solid fa-gem text-base"></i>
+              </div>
+              <h3 class="font-heading text-lg font-bold text-white">Thread Jewellery</h3>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col justify-between flex-grow">
+            <div>
+              <p class="font-body text-xs text-light text-muted mb-4 line-clamp-3">Handmade silk thread jewellery sets custom matched to your sarees and dresses. Stunning designs for necklaces, earrings, and bangles.</p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Custom Necklaces & Bangles</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Elegant Earrings & Jhumkas</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Complete Bridal Match Sets</li>
+              </ul>
+            </div>
+            <button class="service-learn-more w-full py-2.5 rounded-xl border border-gold text-xs font-semibold uppercase tracking-wider text-darkText hover:bg-gold hover:text-white transition-colors duration-300" data-service="jewellery">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Service 4: Saree Draping -->
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col h-full bg-white/70" data-aos="fade-up" data-aos-delay="400">
+          <div class="h-56 relative overflow-hidden">
+            <img src="images/file_00000000c1187208b12f0803a106b814.png" alt="Saree Draping Models" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 flex items-center gap-2">
+              <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-amber-600 border border-white/20">
+                <i class="fa-solid fa-vest text-base"></i>
+              </div>
+              <h3 class="font-heading text-lg font-bold text-white">Saree Draping</h3>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col justify-between flex-grow">
+            <div>
+              <p class="font-body text-xs text-light text-muted mb-4 line-clamp-3">Look elegant and carry your saree with ease. Professional draping and pre-pleating services for brides, events, and parties.</p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Bridal & Party Draping</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Pre-pleating & Folding Services</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Comfort-fit, long lasting secure styles</li>
+              </ul>
+            </div>
+            <button class="service-learn-more w-full py-2.5 rounded-xl border border-gold text-xs font-semibold uppercase tracking-wider text-darkText hover:bg-gold hover:text-white transition-colors duration-300" data-service="saree">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Service 5: Customized Gifts -->
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col h-full bg-white/70" data-aos="fade-up" data-aos-delay="500">
+          <div class="h-56 relative overflow-hidden">
+            <img src="images/IMG-20260201-WA0004.jpg" alt="Chocolate & Rose Gift Bouquet" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 flex items-center gap-2">
+              <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-amber-600 border border-white/20">
+                <i class="fa-solid fa-gift text-base"></i>
+              </div>
+              <h3 class="font-heading text-lg font-bold text-white">Customized Gifts</h3>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col justify-between flex-grow">
+            <div>
+              <p class="font-body text-xs text-light text-muted mb-4 line-clamp-3">Beautiful, memory-capturing handmade scrapbooks, greeting cards, baby shower trays, explosion boxes, and personalized gifts made with love.</p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Scrapbooks & Explosion Boxes</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Birthday, Anniversary & Baby Shower gifts</li>
+                <li class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-square-check text-amber-500"></i> Customized hampers & plates packing</li>
+              </ul>
+            </div>
+            <button class="service-learn-more w-full py-2.5 rounded-xl border border-gold text-xs font-semibold uppercase tracking-wider text-darkText hover:bg-gold hover:text-white transition-colors duration-300" data-service="gifts">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TRAINING ACADEMY SECTION
+       ========================================== -->
+  <section id="training" class="py-24 bg-primary/10 dark:bg-neutral-900/30 relative">
+    <div class="container mx-auto px-4 md:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left text Content -->
+        <div class="lg:col-span-7" data-aos="fade-right">
+          <span class="text-xs uppercase tracking-widest text-amber-600 dark:text-gold font-semibold mb-2 block">Creative Academy</span>
+          <h2 class="font-heading text-3xl md:text-4xl font-bold text-darkText mb-6">Professional Training Classes</h2>
+          <p class="font-body text-sm text-light text-muted mb-8 leading-relaxed">
+            Turn your passion into a certified career. We offer personalized, step-by-step practical training classes in key creative works. Learn from 5+ years of experienced teachers, and get official certificate credentials on completion.
+          </p>
+
+          <!-- Courses list -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            <!-- 1 -->
+            <div class="flex items-center gap-3 p-4 rounded-xl bg-white dark:bg-neutral-800 shadow-sm border border-primary/25">
+              <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center font-bold">01</div>
+              <div>
+                <h4 class="font-heading text-sm font-bold text-darkText">Aari Work</h4>
+                <p class="text-[10px] text-light">Basic to Advanced Embroidery</p>
+              </div>
+            </div>
+            <!-- 2 -->
+            <div class="flex items-center gap-3 p-4 rounded-xl bg-white dark:bg-neutral-800 shadow-sm border border-primary/25">
+              <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center font-bold">02</div>
+              <div>
+                <h4 class="font-heading text-sm font-bold text-darkText">Mehendi Art</h4>
+                <p class="text-[10px] text-light">Intricate Bridal Symmetries</p>
+              </div>
+            </div>
+            <!-- 3 -->
+            <div class="flex items-center gap-3 p-4 rounded-xl bg-white dark:bg-neutral-800 shadow-sm border border-primary/25">
+              <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center font-bold">03</div>
+              <div>
+                <h4 class="font-heading text-sm font-bold text-darkText">Thread Jewellery</h4>
+                <p class="text-[10px] text-light">Silk Thread set making</p>
+              </div>
+            </div>
+            <!-- 4 -->
+            <div class="flex items-center gap-3 p-4 rounded-xl bg-white dark:bg-neutral-800 shadow-sm border border-primary/25">
+              <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center font-bold">04</div>
+              <div>
+                <h4 class="font-heading text-sm font-bold text-darkText">Saree Draping</h4>
+                <p class="text-[10px] text-light">Professional pre-pleat & drape</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Benefits Checklist -->
+          <div class="mb-10">
+            <h4 class="font-heading text-base font-bold text-darkText mb-4">Academy Learning Benefits:</h4>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+              <span class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-circle-check text-green-500"></i> Beginner Friendly</span>
+              <span class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-circle-check text-green-500"></i> Practical Sessions</span>
+              <span class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-circle-check text-green-500"></i> Individual Classes</span>
+              <span class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-circle-check text-green-500"></i> Batch Classes</span>
+              <span class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-circle-check text-green-500"></i> Affordable Fees</span>
+              <span class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-circle-check text-green-500"></i> Friendly Guidance</span>
+              <span class="flex items-center gap-2 text-xs text-light"><i class="fa-solid fa-circle-check text-amber-500"></i> Certificate Issued</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn-luxury btn-luxury-primary px-8 py-3.5 rounded-full font-semibold uppercase tracking-wider text-sm inline-flex items-center gap-2">
+            <i class="fa-solid fa-graduation-cap"></i> Join Our Training
+          </a>
+        </div>
+
+        <!-- Right image placeholder (Student mehendi work instagram story screenshot) -->
+        <div class="lg:col-span-5" data-aos="fade-left" data-aos-delay="200">
+          <div class="relative rounded-2xl overflow-hidden glass-card p-3 bg-white/70">
+            <a href="images/Screenshot_2026-07-02-22-31-09-953_com.instagram.android.jpg" class="glightbox" data-title="Student Practical Work" data-description="Gorgeous bridal mehendi details drawn by a Nirai Creations student.">
+              <img src="images/Screenshot_2026-07-02-22-31-09-953_com.instagram.android.jpg" alt="Nirai Creations Student Work Henna" class="w-full h-auto rounded-xl object-cover shadow-sm">
+            </a>
+            <div class="absolute bottom-6 right-6 px-4 py-2 bg-gold-gradient rounded-full text-white font-body text-xs font-semibold shadow-lg">
+              ✨ Academy Classes
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       WHY CHOOSE US
+       ========================================== -->
+  <section class="py-24 bg-white/50 dark:bg-black/5">
+    <div class="container mx-auto px-4 md:px-8">
+      <!-- Section Title -->
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-xs uppercase tracking-widest text-amber-600 dark:text-gold font-semibold mb-2 block">Our Values</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-bold text-darkText">Why Choose Nirai Creations?</h2>
+        <div class="w-24 h-0.5 bg-gold-gradient mx-auto mt-4"></div>
+      </div>
+
+      <!-- Values Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- 1 -->
+        <div class="p-6 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-6px] transition-all duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-12 h-12 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center mx-auto mb-4 text-xl">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h4 class="font-heading text-base font-bold text-darkText mb-2">Customized Designs</h4>
+          <p class="font-body text-xs text-light text-muted">Bespoke details mapped strictly to fit your individual style needs.</p>
+        </div>
+        <!-- 2 -->
+        <div class="p-6 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-6px] transition-all duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-12 h-12 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center mx-auto mb-4 text-xl">
+            <i class="fa-solid fa-gem"></i>
+          </div>
+          <h4 class="font-heading text-base font-bold text-darkText mb-2">Premium Quality</h4>
+          <p class="font-body text-xs text-light text-muted">Using only the finest materials, silk threads, and natural mehendi stains.</p>
+        </div>
+        <!-- 3 -->
+        <div class="p-6 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-6px] transition-all duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-12 h-12 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center mx-auto mb-4 text-xl">
+            <i class="fa-solid fa-tags"></i>
+          </div>
+          <h4 class="font-heading text-base font-bold text-darkText mb-2">Affordable Pricing</h4>
+          <p class="font-body text-xs text-light text-muted">Luxury finishes, starting price from ₹1000 onwards for general works.</p>
+        </div>
+        <!-- 4 -->
+        <div class="p-6 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-6px] transition-all duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="400">
+          <div class="w-12 h-12 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center mx-auto mb-4 text-xl">
+            <i class="fa-solid fa-user-graduate"></i>
+          </div>
+          <h4 class="font-heading text-base font-bold text-darkText mb-2">Professional Trainers</h4>
+          <p class="font-body text-xs text-light text-muted">Step-by-step guidance under skilled boutique creators with 5+ years experience.</p>
+        </div>
+        <!-- 5 -->
+        <div class="p-6 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-6px] transition-all duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-12 h-12 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center mx-auto mb-4 text-xl">
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+          <h4 class="font-heading text-base font-bold text-darkText mb-2">Creative Ideas</h4>
+          <p class="font-body text-xs text-light text-muted">Fresh, modern styles blending traditional art with current boutique trends.</p>
+        </div>
+        <!-- 6 -->
+        <div class="p-6 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-6px] transition-all duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-12 h-12 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center mx-auto mb-4 text-xl">
+            <i class="fa-solid fa-shipping-fast"></i>
+          </div>
+          <h4 class="font-heading text-base font-bold text-darkText mb-2">Timely Delivery</h4>
+          <p class="font-body text-xs text-light text-muted">Strict adherence to delivery calendars for peace of mind during big events.</p>
+        </div>
+        <!-- 7 -->
+        <div class="p-6 rounded-xl border border-primary/20 bg-white/60 dark:bg-neutral-800/40 text-center hover:border-gold hover:translate-y-[-6px] transition-all duration-300 shadow-sm" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-12 h-12 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center mx-auto mb-4 text-xl">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <h4 class="font-heading text-base font-bold text-darkText mb-2">Customer Satisfaction</h4>
+          <p class="font-body text-xs text-light text-muted">100+ happy bridal and design custom orders across Tamil Nadu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       STATISTICS SECTION (PARALLAX EFFECT)
+       ========================================== -->
+  <section class="py-20 relative bg-neutral-900 text-white overflow-hidden">
+    <!-- Decorative background elements -->
+    <div class="absolute inset-0 bg-cover bg-center opacity-10 bg-gold-gradient" style="background-image: url('images/file_00000000c1187208b12f0803a106b814.png');"></div>
+    <div class="absolute -top-12 -left-12 w-64 h-64 rounded-full bg-primary/20 blur-3xl pointer-events-none"></div>
+    
+    <div class="container mx-auto px-4 md:px-8 relative z-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 text-center">
+        <!-- 1 -->
+        <div class="p-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center text-gold text-2xl mx-auto mb-3">
+            <i class="fa-solid fa-calendar-check"></i>
+          </div>
+          <h3 class="counter-number font-heading text-3xl md:text-4xl font-extrabold text-gold" data-target="5" data-suffix="+">0+</h3>
+          <p class="font-body text-xs text-gray-400 mt-1 uppercase tracking-wider">Years Experience</p>
+        </div>
+        <!-- 2 -->
+        <div class="p-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center text-gold text-2xl mx-auto mb-3">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <h3 class="counter-number font-heading text-3xl md:text-4xl font-extrabold text-gold" data-target="100" data-suffix="+">0+</h3>
+          <p class="font-body text-xs text-gray-400 mt-1 uppercase tracking-wider">Happy Customers</p>
+        </div>
+        <!-- 3 -->
+        <div class="p-4" data-aos="zoom-in" data-aos-delay="300">
+          <div class="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center text-gold text-2xl mx-auto mb-3">
+            <i class="fa-solid fa-box-open"></i>
+          </div>
+          <h3 class="counter-number font-heading text-3xl md:text-4xl font-extrabold text-gold" data-target="1000" data-suffix="+">0+</h3>
+          <p class="font-body text-xs text-gray-400 mt-1 uppercase tracking-wider">Projects Completed</p>
+        </div>
+        <!-- 4 -->
+        <div class="p-4" data-aos="zoom-in" data-aos-delay="400">
+          <div class="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center text-gold text-2xl mx-auto mb-3">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <h3 class="counter-number font-heading text-3xl md:text-4xl font-extrabold text-gold" data-target="100" data-suffix="%">0%</h3>
+          <p class="font-body text-xs text-gray-400 mt-1 uppercase tracking-wider">Satisfaction Rate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       GALLERY SECTION
+       ========================================== -->
+  <section id="gallery" class="py-24">
+    <div class="container mx-auto px-4 md:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-xs uppercase tracking-widest text-amber-600 dark:text-gold font-semibold mb-2 block">Our Portfolio</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-bold text-darkText">Work Gallery</h2>
+        <div class="w-24 h-0.5 bg-gold-gradient mx-auto mt-4"></div>
+        <p class="font-body text-sm text-light mt-4">Browse our premium project catalog. Click any photo to open in our high-definition zoom lightbox viewer.</p>
+      </div>
+
+      <!-- Gallery Filters -->
+      <div class="flex flex-wrap justify-center gap-2 mb-12" data-aos="fade-up">
+        <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-gold-gradient text-white transition-all shadow-sm duration-300" data-filter="all">All</button>
+        <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-gray-600 dark:bg-gray-800 dark:text-gray-300 hover:text-gold shadow-sm transition-all duration-300" data-filter="aari">Aari Work</button>
+        <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-gray-600 dark:bg-gray-800 dark:text-gray-300 hover:text-gold shadow-sm transition-all duration-300" data-filter="mehendi">Mehendi</button>
+        <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-gray-600 dark:bg-gray-800 dark:text-gray-300 hover:text-gold shadow-sm transition-all duration-300" data-filter="jewellery">Thread Jewellery</button>
+        <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-gray-600 dark:bg-gray-800 dark:text-gray-300 hover:text-gold shadow-sm transition-all duration-300" data-filter="saree">Saree Draping</button>
+        <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-gray-600 dark:bg-gray-800 dark:text-gray-300 hover:text-gold shadow-sm transition-all duration-300" data-filter="gifts">Custom Gifts</button>
+        <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-gray-600 dark:bg-gray-800 dark:text-gray-300 hover:text-gold shadow-sm transition-all duration-300" data-filter="training">Training</button>
+        <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-gray-600 dark:bg-gray-800 dark:text-gray-300 hover:text-gold shadow-sm transition-all duration-300" data-filter="cert">Certificates</button>
+      </div>
+
+      <!-- Gallery Grid (Rendered Dynamically via script.js for all 21 images) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6" id="gallery-grid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TESTIMONIALS SECTION
+       ========================================== -->
+  <section id="testimonials" class="py-24 bg-primary/10 dark:bg-neutral-900/30 relative">
+    <div class="container mx-auto px-4 md:px-8">
+      <!-- Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-xs uppercase tracking-widest text-amber-600 dark:text-gold font-semibold mb-2 block">Reviews</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-bold text-darkText">What Customers Say</h2>
+        <div class="w-24 h-0.5 bg-gold-gradient mx-auto mt-4"></div>
+      </div>
+
+      <!-- Testimonials Swiper & Real Whatsapp Review screenshots -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center" data-aos="fade-up">
+        <!-- Swiper reviews -->
+        <div class="lg:col-span-8 swiper testimonials-swiper pb-12">
+          <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide h-auto">
+              <div class="p-8 rounded-2xl bg-white dark:bg-neutral-800 shadow-md border border-primary/20 flex flex-col justify-between h-full">
+                <div>
+                  <div class="flex items-center gap-1 text-amber-500 mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="font-body text-xs text-light text-muted italic mb-6 leading-relaxed">
+                    "Beautiful work and excellent finishing. Ordered a bridal blouse with customized Aari embroidery and it exceeded my expectations! The detail on the sleeves was incredibly premium."
+                  </p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full overflow-hidden border border-gold/40 flex items-center justify-center bg-pink-100 text-pink-500 font-bold text-sm">KS</div>
+                  <div>
+                    <h4 class="font-heading text-xs font-bold text-darkText">Karthika Sundar</h4>
+                    <p class="text-[9px] text-light">Bridal Customer</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide h-auto">
+              <div class="p-8 rounded-2xl bg-white dark:bg-neutral-800 shadow-md border border-primary/20 flex flex-col justify-between h-full">
+                <div>
+                  <div class="flex items-center gap-1 text-amber-500 mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="font-body text-xs text-light text-muted italic mb-6 leading-relaxed">
+                    "The classes are extremely easy to understand. I took the Mehendi Art classes and the teacher was so patient. Practical sessions helped me improve my hand speed and symmetrical drawing."
+                  </p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full overflow-hidden border border-gold/40 flex items-center justify-center bg-pink-100 text-pink-500 font-bold text-sm">DB</div>
+                  <div>
+                    <h4 class="font-heading text-xs font-bold text-darkText">Divya Bharathi</h4>
+                    <p class="text-[9px] text-light">Academy Student</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide h-auto">
+              <div class="p-8 rounded-2xl bg-white dark:bg-neutral-800 shadow-md border border-primary/20 flex flex-col justify-between h-full">
+                <div>
+                  <div class="flex items-center gap-1 text-amber-500 mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="font-body text-xs text-light text-muted italic mb-6 leading-relaxed">
+                    "Loved the customized gift. I ordered an explosion box scrapbook for my wedding anniversary. The craftsmanship was clean, and they incorporated all my photos beautifully!"
+                  </p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full overflow-hidden border border-gold/40 flex items-center justify-center bg-pink-100 text-pink-500 font-bold text-sm">MR</div>
+                  <div>
+                    <h4 class="font-heading text-xs font-bold text-darkText">Meera Ram</h4>
+                    <p class="text-[9px] text-light">Gift Shop Customer</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Pagination -->
+          <div class="swiper-pagination mt-6"></div>
+        </div>
+
+        <!-- Right Side: Verifiable review screenshot (butterfly bracelet review) -->
+        <div class="lg:col-span-4" data-aos="fade-left" data-aos-delay="200">
+          <div class="glass-card rounded-2xl overflow-hidden p-2.5 bg-white/70 text-center">
+            <a href="images/Screenshot_2026-07-02-22-08-23-647_com.instagram.android.jpg" class="glightbox" data-title="WhatsApp Customer Review" data-description="Verifiable feedback shared on our social handle regarding adjustable customized bracelets.">
+              <img src="images/Screenshot_2026-07-02-22-08-23-647_com.instagram.android.jpg" alt="WhatsApp Review Screenshot" class="w-full h-auto rounded-xl object-cover shadow-sm hover:scale-[1.02] transition-transform duration-300">
+            </a>
+            <p class="font-body text-[10px] text-gray-500 dark:text-gray-400 mt-2"><i class="fa-solid fa-certificate text-gold mr-1"></i> Verified WhatsApp Feedback</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CERTIFICATES & ACHIEVEMENTS SECTION
+       ========================================== -->
+  <section id="certificates" class="py-24 bg-white/40 dark:bg-black/10">
+    <div class="container mx-auto px-4 md:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-xs uppercase tracking-widest text-amber-600 dark:text-gold font-semibold mb-2 block">Our Milestones</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-bold text-darkText">Certificates & Achievements</h2>
+        <div class="w-24 h-0.5 bg-gold-gradient mx-auto mt-4"></div>
+        <p class="font-body text-sm text-light mt-4">Explore our professional training program specifications and verifiable student milestone outputs.</p>
+      </div>
+
+      <!-- Certificates/Achievement Cards Grid (Displays brochure files + student work) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-aos="fade-up" data-aos-delay="100">
+        <!-- Card 1: Aari Class Brochure -->
+        <div class="glass-card rounded-2xl overflow-hidden p-2.5 bg-white/70">
+          <a href="images/file_000000006d78720883dd6198d2e53885.png" class="glightbox" data-gallery="cert-gallery" data-title="Aari Work Classes Brochure" data-description="Professional Aari Embroidery Course details - basic to advanced level.">
+            <div class="aspect-[4/3] rounded-xl overflow-hidden relative">
+              <img src="images/file_000000006d78720883dd6198d2e53885.png" alt="Aari Work Classes Brochure" class="w-full h-full object-cover">
+            </div>
+          </a>
+          <div class="p-3 text-center">
+            <h4 class="font-heading text-xs font-bold text-darkText">Aari Work Program</h4>
+          </div>
+        </div>
+
+        <!-- Card 2: Mehendi Class Brochure -->
+        <div class="glass-card rounded-2xl overflow-hidden p-2.5 bg-white/70">
+          <a href="images/file_0000000025b87208aeafa077edc52fdb.png" class="glightbox" data-gallery="cert-gallery" data-title="Mehendi Art Classes Brochure" data-description="Step by step professional Mehendi training course specs.">
+            <div class="aspect-[4/3] rounded-xl overflow-hidden relative">
+              <img src="images/file_0000000025b87208aeafa077edc52fdb.png" alt="Mehendi Art Classes Brochure" class="w-full h-full object-cover">
+            </div>
+          </a>
+          <div class="p-3 text-center">
+            <h4 class="font-heading text-xs font-bold text-darkText">Mehendi Art Program</h4>
+          </div>
+        </div>
+
+        <!-- Card 3: Thread Jewellery Class Brochure -->
+        <div class="glass-card rounded-2xl overflow-hidden p-2.5 bg-white/70">
+          <a href="images/file_00000000f2e072089d8c98925e720b03.png" class="glightbox" data-gallery="cert-gallery" data-title="Thread Jewellery making Brochure" data-description="Silk Thread jewellery making academy curriculum.">
+            <div class="aspect-[4/3] rounded-xl overflow-hidden relative">
+              <img src="images/file_00000000f2e072089d8c98925e720b03.png" alt="Thread Jewellery Classes Brochure" class="w-full h-full object-cover">
+            </div>
+          </a>
+          <div class="p-3 text-center">
+            <h4 class="font-heading text-xs font-bold text-darkText">Jewellery Making</h4>
+          </div>
+        </div>
+
+        <!-- Card 4: Student Work sample -->
+        <div class="glass-card rounded-2xl overflow-hidden p-2.5 bg-white/70">
+          <a href="images/Screenshot_2026-07-02-22-31-09-953_com.instagram.android.jpg" class="glightbox" data-gallery="cert-gallery" data-title="Student Practical Work" data-description="Verifiable henna design completed by a student of Nirai Creations.">
+            <div class="aspect-[4/3] rounded-xl overflow-hidden relative">
+              <img src="images/Screenshot_2026-07-02-22-31-09-953_com.instagram.android.jpg" alt="Student Work Henna Detail" class="w-full h-full object-cover">
+            </div>
+          </a>
+          <div class="p-3 text-center">
+            <h4 class="font-heading text-xs font-bold text-darkText">Student Achievements</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FAQ SECTION
+       ========================================== -->
+  <section id="faq" class="py-24">
+    <div class="container mx-auto px-4 md:px-8">
+      <!-- Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-xs uppercase tracking-widest text-amber-600 dark:text-gold font-semibold mb-2 block">Quick Answers</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-bold text-darkText">Frequently Asked Questions</h2>
+        <div class="w-24 h-0.5 bg-gold-gradient mx-auto mt-4"></div>
+      </div>
+
+      <!-- FAQ Container -->
+      <div class="max-w-3xl mx-auto space-y-4" data-aos="fade-up" data-aos-delay="100">
+        <!-- 1 -->
+        <div class="faq-item p-5 rounded-2xl border border-primary/20 bg-white/70 dark:bg-neutral-800/40 shadow-sm transition-all duration-300">
+          <div class="faq-header flex items-center justify-between gap-4">
+            <h4 class="font-heading text-xs sm:text-sm md:text-base font-bold text-darkText">How do I book an order for Customized Aari Work?</h4>
+            <i class="fa-solid fa-chevron-down faq-icon text-sm text-gray-400"></i>
+          </div>
+          <div class="faq-content">
+            <p class="font-body text-xs text-light mt-3 pt-3 border-t border-primary/10 leading-relaxed text-muted">
+              To book an order, you can fill out our contact enquiry form or click on the "WhatsApp Now" buttons to chat with us. You can share your blouse/dress material, measurements, and preferred design motifs. We recommend booking bridal blouse orders at least 15-20 days in advance.
+            </p>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="faq-item p-5 rounded-2xl border border-primary/20 bg-white/70 dark:bg-neutral-800/40 shadow-sm transition-all duration-300">
+          <div class="faq-header flex items-center justify-between gap-4">
+            <h4 class="font-heading text-xs sm:text-sm md:text-base font-bold text-darkText">What is the starting price for your handmade products?</h4>
+            <i class="fa-solid fa-chevron-down faq-icon text-sm text-gray-400"></i>
+          </div>
+          <div class="faq-content">
+            <p class="font-body text-xs text-light mt-3 pt-3 border-t border-primary/10 leading-relaxed text-muted">
+              Our basic handmade designs and custom creations start from ₹1000. Blouses, heavy embroidery, and customized luxury scrapbooks vary based on the hours of handcrafted detail required.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="faq-item p-5 rounded-2xl border border-primary/20 bg-white/70 dark:bg-neutral-800/40 shadow-sm transition-all duration-300">
+          <div class="faq-header flex items-center justify-between gap-4">
+            <h4 class="font-heading text-xs sm:text-sm md:text-base font-bold text-darkText">Are the Training Classes available for beginners?</h4>
+            <i class="fa-solid fa-chevron-down faq-icon text-sm text-gray-400"></i>
+          </div>
+          <div class="faq-content">
+            <p class="font-body text-xs text-light mt-3 pt-3 border-t border-primary/10 leading-relaxed text-muted">
+              Yes, absolutely! All our training courses (Aari Embroidery, Mehendi Art, Thread Jewellery Making, Saree Draping) are beginner-friendly. We start from the absolute basics and gradually move to advanced levels. We offer individual focus sessions and batch classes.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="faq-item p-5 rounded-2xl border border-primary/20 bg-white/70 dark:bg-neutral-800/40 shadow-sm transition-all duration-300">
+          <div class="faq-header flex items-center justify-between gap-4">
+            <h4 class="font-heading text-xs sm:text-sm md:text-base font-bold text-darkText">Will I get a certificate after completing my course?</h4>
+            <i class="fa-solid fa-chevron-down faq-icon text-sm text-gray-400"></i>
+          </div>
+          <div class="faq-content">
+            <p class="font-body text-xs text-light mt-3 pt-3 border-t border-primary/10 leading-relaxed text-muted">
+              Yes. Nirai Creations issues official academy course completion certificates. These certificates hold professional value for establishing your own boutique business or running local training programs.
+            </p>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="faq-item p-5 rounded-2xl border border-primary/20 bg-white/70 dark:bg-neutral-800/40 shadow-sm transition-all duration-300">
+          <div class="faq-header flex items-center justify-between gap-4">
+            <h4 class="font-heading text-xs sm:text-sm md:text-base font-bold text-darkText">Do you offer home services for Saree Draping and Mehendi?</h4>
+            <i class="fa-solid fa-chevron-down faq-icon text-sm text-gray-400"></i>
+          </div>
+          <div class="faq-content">
+            <p class="font-body text-xs text-light mt-3 pt-3 border-t border-primary/10 leading-relaxed text-muted">
+              Yes, we offer on-location professional saree draping and bridal mehendi bookings across Kumbakonam and neighboring districts. Travel fees may apply depending on the distance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+  <section id="contact" class="py-24 bg-primary/10 dark:bg-neutral-900/30 relative">
+    <div class="container mx-auto px-4 md:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Left: Contact Form -->
+        <div class="lg:col-span-7 bg-white dark:bg-neutral-800 p-8 rounded-2xl border border-primary/20 shadow-lg" data-aos="fade-right">
+          <h3 class="font-heading text-2xl font-bold text-darkText mb-2">Send an Enquiry</h3>
+          <p class="font-body text-xs text-light text-muted mb-8">Fill in your requirements and we will contact you as soon as possible.</p>
+          
+          <form id="contact-form" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- Name -->
+              <div>
+                <label for="form-name" class="block font-body text-xs font-semibold text-darkText mb-1.5">Full Name *</label>
+                <input type="text" id="form-name" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 dark:border-neutral-700 bg-secondary dark:bg-neutral-900 text-xs font-medium text-darkText" placeholder="Your Name" required>
+              </div>
+              <!-- Phone -->
+              <div>
+                <label for="form-phone" class="block font-body text-xs font-semibold text-darkText mb-1.5">Phone Number *</label>
+                <input type="tel" id="form-phone" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 dark:border-neutral-700 bg-secondary dark:bg-neutral-900 text-xs font-medium text-darkText" placeholder="Your mobile number" required>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- Email -->
+              <div>
+                <label for="form-email" class="block font-body text-xs font-semibold text-darkText mb-1.5">Email Address</label>
+                <input type="email" id="form-email" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 dark:border-neutral-700 bg-secondary dark:bg-neutral-900 text-xs font-medium text-darkText" placeholder="you@example.com">
+              </div>
+              <!-- Service Interested -->
+              <div>
+                <label for="form-service" class="block font-body text-xs font-semibold text-darkText mb-1.5">Service Interested</label>
+                <select id="form-service" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 dark:border-neutral-700 bg-secondary dark:bg-neutral-900 text-xs font-medium text-darkText">
+                  <option value="Aari Work Blouses">Aari Work Blouses</option>
+                  <option value="Bridal Mehendi Art">Bridal Mehendi Art</option>
+                  <option value="Silk Thread Jewellery">Silk Thread Jewellery</option>
+                  <option value="Saree Draping & Pre-pleating">Saree Draping & Pre-pleating</option>
+                  <option value="Custom Handmade Gifts">Custom Handmade Gifts</option>
+                  <option value="Academy Training Classes">Academy Training Classes</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div>
+              <label for="form-message" class="block font-body text-xs font-semibold text-darkText mb-1.5">Message / Requirements</label>
+              <textarea id="form-message" rows="4" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 dark:border-neutral-700 bg-secondary dark:bg-neutral-900 text-xs font-medium text-darkText" placeholder="Describe the design details, measurements, or class batch preferences..."></textarea>
+            </div>
+
+            <!-- Submit buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 pt-4">
+              <button type="submit" class="btn-luxury btn-luxury-primary flex-1 py-3 rounded-full text-xs font-semibold uppercase tracking-wider text-center">
+                Send Enquiry
+              </button>
+              <button type="button" id="form-whatsapp-btn" class="btn-luxury btn-luxury-secondary flex-1 py-3 rounded-full text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg text-green-500"></i> WhatsApp Now
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: Address & Maps -->
+        <div class="lg:col-span-5 flex flex-col justify-between gap-8" data-aos="fade-left" data-aos-delay="200">
+          <!-- Info Details -->
+          <div class="space-y-6">
+            <h3 class="font-heading text-2xl font-bold text-darkText">Get In Touch</h3>
+            <p class="font-body text-xs text-light text-muted leading-relaxed">
+              We look forward to creating magic for you. Reach out via call, email, or visit our Kumbakonam boutique to discuss your designs.
+            </p>
+            
+            <div class="space-y-4">
+              <!-- Location -->
+              <a href="https://maps.app.goo.gl/YYP5ZuTSzyE8Td5R9" target="_blank" class="flex items-start gap-4 p-4 rounded-xl border border-primary/25 bg-white/40 dark:bg-neutral-800/40 hover:border-gold transition-colors duration-300">
+                <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-solid fa-map-location-dot"></i>
+                </div>
+                <div>
+                  <h4 class="font-heading text-xs font-bold text-darkText">Our Location</h4>
+                  <p class="font-body text-[10px] text-light mt-0.5">Kumbakonam, Tamil Nadu, India</p>
+                  <span class="text-[9px] text-amber-600 font-semibold underline mt-1 block">View on Google Maps</span>
+                </div>
+              </a>
+
+              <!-- Contacts -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <a href="tel:6369207992" class="flex items-center gap-3 p-4 rounded-xl border border-primary/25 bg-white/40 dark:bg-neutral-800/40 hover:border-gold transition-colors duration-300">
+                  <div class="w-8 h-8 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center flex-shrink-0">
+                    <i class="fa-solid fa-phone text-xs"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-heading text-[10px] font-bold text-darkText">Call Us</h4>
+                    <p class="font-body text-[9px] text-light mt-0.5">63692 07992</p>
+                  </div>
+                </a>
+
+                <a href="mailto:niraicreations55@gmail.com" class="flex items-center gap-3 p-4 rounded-xl border border-primary/25 bg-white/40 dark:bg-neutral-800/40 hover:border-gold transition-colors duration-300">
+                  <div class="w-8 h-8 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center flex-shrink-0">
+                    <i class="fa-solid fa-envelope text-xs"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-heading text-[10px] font-bold text-darkText">Email Us</h4>
+                    <p class="font-body text-[9px] text-light mt-0.5">niraicreations55@gmail.com</p>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Social Links inside contact -->
+              <div class="flex items-center gap-3 p-4 rounded-xl border border-primary/25 bg-white/40 dark:bg-neutral-800/40">
+                <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </div>
+                <div>
+                  <h4 class="font-heading text-xs font-bold text-darkText">Social Media Handles</h4>
+                  <div class="flex gap-4 mt-1">
+                    <a href="https://www.instagram.com/nirai.creations?igsh=MWI5ZHEzYm9iaXZsZw==" target="_blank" class="text-xs text-amber-600 font-semibold underline flex items-center gap-1 hover:text-gold transition-colors">
+                      <i class="fa-brands fa-instagram"></i> Instagram
+                    </a>
+                    <a href="https://www.youtube.com/@niraicreations8254" target="_blank" class="text-xs text-amber-600 font-semibold underline flex items-center gap-1 hover:text-gold transition-colors">
+                      <i class="fa-brands fa-youtube"></i> YouTube
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Working Hours -->
+              <div class="flex items-start gap-4 p-4 rounded-xl border border-primary/25 bg-white/40 dark:bg-neutral-800/40">
+                <div class="w-10 h-10 rounded-full bg-pink-100 dark:bg-pink-900/30 text-amber-600 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-solid fa-clock"></i>
+                </div>
+                <div>
+                  <h4 class="font-heading text-xs font-bold text-darkText">Working Hours</h4>
+                  <p class="font-body text-[10px] text-light mt-0.5">Monday – Saturday</p>
+                  <p class="font-body text-[10px] font-semibold text-amber-600">9:00 AM – 7:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Maps Iframe -->
+          <div class="w-full h-44 rounded-xl overflow-hidden border border-primary/25 shadow-sm">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.4800266042456!2d79.3789495!3d10.963499!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a552d4317f2251f%3A0xe54d8fb867e3a9c!2sKumbakonam%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="bg-neutral-900 text-white pt-16 pb-8 border-t border-gold/10">
+    <div class="container mx-auto px-4 md:px-8">
+      <!-- Centered Logo inside Footer -->
+      <div class="flex flex-col items-center mb-12">
+        <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-gold/45 bg-white mb-3">
+          <img src="logo/logo.png" alt="Nirai Creations Logo" class="w-full h-full object-cover">
+        </div>
+        <h2 class="font-heading text-2xl font-bold tracking-widest text-white">Nirai Creations</h2>
+        <p class="font-body text-xs text-gray-500 uppercase tracking-widest mt-1">Handcrafted with Love | Learn with Passion</p>
+        <div class="w-24 h-[1px] bg-gold/30 mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <!-- Column 1: Brand description -->
+        <div class="space-y-4">
+          <h4 class="font-heading text-sm font-bold text-gold tracking-wider uppercase">About The Brand</h4>
+          <p class="font-body text-xs text-gray-400 leading-relaxed">
+            Beautiful handmade creations and professional training for every occasion. Elegant premium designs made with love.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://www.instagram.com/nirai.creations?igsh=MWI5ZHEzYm9iaXZsZw==" target="_blank" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold text-white hover:scale-105 transition-all duration-300" aria-label="Instagram">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+            <a href="https://www.youtube.com/@niraicreations8254" target="_blank" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold text-white hover:scale-105 transition-all duration-300" aria-label="YouTube">
+              <i class="fa-brands fa-youtube text-sm"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div>
+          <h4 class="font-heading text-sm font-bold text-gold tracking-wider mb-4 uppercase">Quick Links</h4>
+          <ul class="space-y-2.5 text-xs text-gray-400">
+            <li><a href="#home" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-chevron-right text-[8px] text-amber-500 mr-2"></i> Home</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-chevron-right text-[8px] text-amber-500 mr-2"></i> About Us</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-chevron-right text-[8px] text-amber-500 mr-2"></i> Boutique Services</a></li>
+            <li><a href="#training" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-chevron-right text-[8px] text-amber-500 mr-2"></i> Training Academy</a></li>
+            <li><a href="#gallery" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-chevron-right text-[8px] text-amber-500 mr-2"></i> Work Gallery</a></li>
+            <li><a href="#certificates" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-chevron-right text-[8px] text-amber-500 mr-2"></i> Certificates</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Academy Courses -->
+        <div>
+          <h4 class="font-heading text-sm font-bold text-gold tracking-wider mb-4 uppercase">Training Courses</h4>
+          <ul class="space-y-2.5 text-xs text-gray-400">
+            <li><a href="#training" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-check text-xs text-amber-500 mr-2"></i> Aari Embroidery Work</a></li>
+            <li><a href="#training" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-check text-xs text-amber-500 mr-2"></i> Mehendi Henna Art</a></li>
+            <li><a href="#training" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-check text-xs text-amber-500 mr-2"></i> Silk Thread Jewellery</a></li>
+            <li><a href="#training" class="hover:text-white transition-colors duration-300"><i class="fa-solid fa-check text-xs text-amber-500 mr-2"></i> Professional Saree Draping</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact details -->
+        <div>
+          <h4 class="font-heading text-sm font-bold text-gold tracking-wider mb-4 uppercase">Contact Info</h4>
+          <ul class="space-y-3 text-xs text-gray-400">
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-phone text-amber-500 mt-0.5"></i>
+              <span>63692 07992</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-envelope text-amber-500 mt-0.5"></i>
+              <span>niraicreations55@gmail.com</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-location-dot text-amber-500 mt-0.5"></i>
+              <span>Kumbakonam, Tamil Nadu, India</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-clock text-amber-500 mt-0.5"></i>
+              <div>
+                <p>Monday – Saturday</p>
+                <p class="text-amber-500 font-semibold mt-0.5">9:00 AM – 7:00 PM</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="border-t border-white/10 pt-6 text-center flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+        <p>&copy; 2026 Nirai Creations. All Rights Reserved.</p>
+        <p>Designed with <i class="fa-solid fa-heart text-red-500 animate-pulse"></i> in Kumbakonam</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       FLOATING WIDGETS
+       ========================================== -->
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="fixed bottom-6 left-6 w-11 h-11 rounded-full bg-gold-gradient text-white flex items-center justify-center shadow-lg hover:scale-105 transition-transform duration-300 z-40" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Floating Social Media Buttons (Instagram and YouTube) -->
+  <div class="fixed top-1/2 right-4 transform -translate-y-1/2 z-40 flex flex-col gap-2 pointer-events-auto">
+    <a href="https://www.instagram.com/nirai.creations?igsh=MWI5ZHEzYm9iaXZsZw==" target="_blank" class="w-10 h-10 rounded-full bg-pink-100 text-pink-600 dark:bg-pink-900/30 dark:text-pink-300 flex items-center justify-center shadow-lg border border-pink-300/35 hover:scale-110 hover:bg-pink-500 hover:text-white transition-all duration-300" aria-label="Instagram Profile">
+      <i class="fa-brands fa-instagram text-lg"></i>
+    </a>
+    <a href="https://www.youtube.com/@niraicreations8254" target="_blank" class="w-10 h-10 rounded-full bg-red-100 text-red-600 dark:bg-red-900/30 dark:text-red-300 flex items-center justify-center shadow-lg border border-red-300/35 hover:scale-110 hover:bg-red-500 hover:text-white transition-all duration-300" aria-label="YouTube Profile">
+      <i class="fa-brands fa-youtube text-lg"></i>
+    </a>
+  </div>
+
+  <!-- Floating WhatsApp Widget -->
+  <button id="whatsapp-toggle" class="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center shadow-2xl hover:scale-105 transition-transform duration-300 animate-bounce z-50" aria-label="Open WhatsApp Chat">
+    <i class="fa-brands fa-whatsapp text-2xl"></i>
+  </button>
+
+  <!-- WhatsApp Chat Box -->
+  <div id="whatsapp-chat-box" class="fixed whatsapp-chat-box bg-white dark:bg-neutral-900 border border-primary/20 rounded-2xl overflow-hidden flex flex-col">
+    <!-- Header -->
+    <div class="bg-green-500 p-4 text-white flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full overflow-hidden border border-white bg-white">
+          <img src="logo/logo.png" alt="Nirai Creations Logo" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <h4 class="font-heading text-xs font-bold">Nirai Creations</h4>
+          <p class="text-[8px] text-green-100 flex items-center gap-1"><i class="fa-solid fa-circle text-[6px] text-green-300 animate-pulse"></i> Typically replies instantly</p>
+        </div>
+      </div>
+      <button id="whatsapp-close" class="text-white hover:text-green-200 text-sm" aria-label="Close chat">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <!-- Chat Body -->
+    <div class="p-4 bg-secondary dark:bg-neutral-900 flex-1 flex flex-col justify-end min-h-[140px]">
+      <div class="bg-white dark:bg-neutral-800 p-3 rounded-2xl rounded-tl-none border border-gray-150 max-w-[85%] mb-4">
+        <p class="font-body text-[10px] text-gray-700 dark:text-gray-300">
+          Hello! How can we assist you with our boutique designs or training classes today?
+        </p>
+        <span class="text-[8px] text-gray-400 mt-1 block text-right">9:01 AM</span>
+      </div>
+    </div>
+    <!-- Input Box -->
+    <div class="p-3 border-t border-gray-100 dark:border-neutral-800 bg-white dark:bg-neutral-900 flex items-center gap-2">
+      <input id="whatsapp-chat-input" type="text" class="flex-1 px-3 py-1.5 bg-gray-50 dark:bg-neutral-800 border border-gray-200 dark:border-neutral-700 rounded-full text-xs font-medium text-darkText" placeholder="Type a message...">
+      <button id="whatsapp-send-btn" class="w-8 h-8 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center transition-colors">
+        <i class="fa-solid fa-paper-plane text-xs"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MODAL: SERVICE DETAIL POPUP
+       ========================================== -->
+  <div id="service-detail-modal" class="fixed inset-0 z-[9999] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="bg-white dark:bg-neutral-900 border border-primary/20 max-w-lg w-full rounded-2xl shadow-2xl overflow-hidden flex flex-col relative" onclick="event.stopPropagation();">
+      <!-- Image header -->
+      <div class="h-48 sm:h-56 relative overflow-hidden">
+        <img id="modal-service-img" src="images/file_00000000c1187208b12f0803a106b814.png" alt="Service Image" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <button id="modal-close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-black/40 hover:bg-black/60 border border-white/20 text-white flex items-center justify-center text-sm" aria-label="Close modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h3 id="modal-service-title" class="absolute bottom-4 left-6 font-heading text-lg sm:text-xl font-bold text-white">Service Detail</h3>
+      </div>
+      <!-- Modal Content Body -->
+      <div class="p-6 overflow-y-auto max-h-[60vh]">
+        <p id="modal-service-desc" class="font-body text-xs text-light text-muted leading-relaxed mb-6">Description of the services...</p>
+        
+        <h4 class="font-heading text-xs font-bold uppercase tracking-wider text-gold mb-3">Key Features:</h4>
+        <ul id="modal-service-features" class="space-y-2 mb-6">
+          <!-- Populated by JS -->
+        </ul>
+
+        <div class="flex items-center gap-3">
+          <a href="#contact" onclick="document.getElementById('service-detail-modal').classList.add('opacity-0', 'pointer-events-none'); document.body.style.overflow = '';" class="btn-luxury btn-luxury-primary flex-1 py-2.5 rounded-xl text-center text-xs font-semibold uppercase tracking-wider">Book Design</a>
+          <button onclick="document.getElementById('service-detail-modal').classList.add('opacity-0', 'pointer-events-none'); document.body.style.overflow = ''; document.getElementById('form-whatsapp-btn').click();" class="btn-luxury btn-luxury-secondary flex-1 py-2.5 rounded-xl text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-green-500"></i> WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       SCRIPTS CDN & CUSTOM SCRIPTS
+       ========================================== -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
