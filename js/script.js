@@ -20,49 +20,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }, 3000);
 
-  // ==========================================
-  // 2. Dark / Light Mode Toggle
-  // ==========================================
-  const themeToggleBtn = document.getElementById('theme-toggle');
-  const themeIcon = document.getElementById('theme-icon');
-  
-  // Check local storage or system preference
-  const savedTheme = localStorage.getItem('theme');
-  const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  
-  if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
-    document.documentElement.setAttribute('data-theme', 'dark');
-    if (themeIcon) {
-      themeIcon.classList.remove('fa-moon');
-      themeIcon.classList.add('fa-sun');
-    }
-  } else {
-    document.documentElement.setAttribute('data-theme', 'light');
-    if (themeIcon) {
-      themeIcon.classList.remove('fa-sun');
-      themeIcon.classList.add('fa-moon');
-    }
-  }
-
-  if (themeToggleBtn) {
-    themeToggleBtn.addEventListener('click', () => {
-      const currentTheme = document.documentElement.getAttribute('data-theme');
-      let newTheme = 'light';
-      
-      if (currentTheme === 'light') {
-        newTheme = 'dark';
-        document.documentElement.setAttribute('data-theme', 'dark');
-        themeIcon.classList.remove('fa-moon');
-        themeIcon.classList.add('fa-sun');
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        themeIcon.classList.remove('fa-sun');
-        themeIcon.classList.add('fa-moon');
-      }
-      
-      localStorage.setItem('theme', newTheme);
-    });
-  }
+  // Force light mode theme
+  document.documentElement.setAttribute('data-theme', 'light');
 
   // ==========================================
   // 3. Scroll Progress Bar & Sticky Header

@@ -23,25 +23,7 @@
   --card-bg: #FFFFFF;
 }
 
-/* Dark Mode Variables */
-[data-theme="dark"] {
-  --primary: #F7C8D8;
-  --primary-light: #3A2B30;
-  --primary-dark: #E2B2C2;
-  --secondary: #121010;
-  --accent-gold: #E5C158;
-  --accent-gold-light: #FCF3CF;
-  --accent-gold-dark: #9A7D0A;
-  --text-dark: #F3F4F6;
-  --text-light: #D1D5DB;
-  --text-muted: #9CA3AF;
-  --bg-white: #1A1818;
-  --bg-glass: rgba(26, 24, 24, 0.75);
-  --border-glass: rgba(229, 193, 88, 0.2);
-  --shadow-soft: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
-  --shadow-luxury: 0 20px 40px -15px rgba(229, 193, 88, 0.1);
-  --card-bg: #221F1F;
-}
+
 
 /* Base resets & styles */
 * {
@@ -179,11 +161,7 @@ body {
   transition: var(--transition-smooth);
 }
 
-[data-theme="dark"] .glass-card {
-  background: rgba(34, 31, 31, 0.7);
-  border: 1px solid rgba(229, 193, 88, 0.15);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
-}
+
 
 .glass-card:hover {
   transform: translateY(-8px);
